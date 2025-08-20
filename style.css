@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(140deg, #3B61C2, #89377A);
+    position: relative;
+}
+
+.form-area{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 440px;
+    height: 460px;
+    background-color: white;
+    border-radius: 8px;
+    padding: 25px 0;
+}
+
+.form-area h1{
+    text-align: center;
+    font-size: 36px;
+    padding-bottom: 10px;
+    
+}
+.form-area .signup {
+    text-align: center;
+}
+
+.signup a{
+    color: #3A90C4;
+}
+
+.login-form{
+    margin: 15px 50px;
+}
+
+.login-form label{
+    color: #3A90C4;
+    font-weight: 600;
+    font-size: 16px;
+}
+.login-form input{
+    width: 100%;
+    padding: 15px 0;
+    border: none;
+    border-bottom: 3px solid #3A90C4;
+    outline: none;
+}
+
+.login-form a{
+    color: #3A90C4;
+}
+
+.login-form button{
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 30px;
+    margin: 25px 0;
+}
